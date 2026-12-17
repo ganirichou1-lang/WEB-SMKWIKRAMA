@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMK Wikrama Bogor: Sejarah dan Jurusan</title>
+  <meta name="description" content="Perjalanan SMK Wikrama Bogor dari sebuah gudang KUD pada 1996 sampai tujuh jurusan hari ini, lewat gedung 3D yang tumbuh mengikuti sejarahnya.">
+  <meta name="theme-color" content="#0F2E3D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#sejarah">Lewati ke sejarah</a>
+
+  <!-- Layar pembuka -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__count"><span id="loaderNum">0</span>%</div>
+      <p class="loader__line">Menyiapkan gedung Wikrama</p>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="SMK Wikrama Bogor, ke atas">
+      <svg class="nav__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="4" y="9" width="24" height="19" rx="2" fill="currentColor" opacity=".18"/>
+        <path d="M4 28V11l12-7 12 7v17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M9 15l3 9 4-7 4 7 3-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <span>Wikrama</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigasi utama">
+      <a href="#sejarah">Sejarah</a>
+      <a href="#perjalanan">Perjalanan</a>
+      <a href="#jurusan">Jurusan</a>
+      <a href="#kunjungi">Kunjungi</a>
+    </nav>
+  </header>
+
+  <!-- Lapisan latar: langit, judul raksasa (di belakang gedung), kanvas 3D, tirai gelap -->
+  <div class="sky" aria-hidden="true"></div>
+  <div class="backdrop-title" aria-hidden="true"><span class="split" data-split>Wikrama</span></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__copy">
+        <h1 class="hero__title">SMK Wikrama Bogor</h1>
+        <p class="hero__lead">Tumbuh dari sebuah gudang KUD pada 1996, kini sekolah kejuruan dengan tujuh jurusan di Jalan Raya Wangun, Bogor.</p>
+      </div>
+      <div class="hero__cue" aria-hidden="true"><span class="hero__cue-line"></span>Gulir untuk mulai</div>
+    </section>
+
+    <!-- SEJARAH: awal mula -->
+    <section class="intro" id="sejarah">
+      <div class="panel intro__panel">
+        <h2 class="reveal-lines">Semua berawal dari sebuah gudang.</h2>
+        <p>Pada 1996, Ir. Itasia Dina Sulvianti dan Dr. H. RP Agus Lelana mendirikan SMK Wikrama Bogor di bawah naungan Yayasan Prawitama. Kelas pertamanya menempati bekas gudang KUD, dengan satu jurusan, Sekretaris, dan 34 siswa.</p>
+        <p>Sejak awal, sekolah ini dirancang untuk membentuk siswa yang berakhlak mulia serta cakap berbahasa Inggris dan memakai komputer.</p>
+        <dl class="facts">
+          <div><dt>34</dt><dd>siswa di angkatan pertama</dd></div>
+          <div><dt>±5.000 m²</dt><dd>lahan kampus Raya Wangun sejak 2001</dd></div>
+          <div><dt>7</dt><dd>jurusan yang dibuka hari ini</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PERJALANAN: timeline horizontal -->
+    <section class="timeline" id="perjalanan">
+      <div class="timeline__head">
+        <h2>Tiga puluh tahun dalam satu gedung</h2>
+        <p>Gulir terus. Gedung di belakang ikut berubah mengikuti tahunnya.</p>
+      </div>
+      <ol class="timeline__track">
+        <li class="tl-card" data-year="1996">
+          <span class="tl-card__year">1996</span>
+          <h3>Kelas pertama di bekas gudang KUD</h3>
+          <p>Wikrama berdiri di bawah Yayasan Prawitama. Jurusan pertamanya Sekretaris, dengan 34 siswa.</p>
+        </li>
+        <li class="tl-card" data-year="1997">
+          <span class="tl-card__year">1997</span>
+          <h3>Tiga pegangan</h3>
+          <p>Sekolah dirancang berakhlak mulia, berbasis bahasa Inggris, dan berbasis komputer.</p>
+        </li>
+        <li class="tl-card" data-year="1998">
+          <span class="tl-card__year">1998</span>
+          <h3>Garasi jadi ruang kelas</h3>
+          <p>Siswa baru melonjak menjadi 120 orang. Wikrama menyewa Villa Andhika dan memakai garasinya sebagai kelas.</p>
+        </li>
+        <li class="tl-card" data-year="1999">
+          <span class="tl-card__year">1999</span>
+          <h3>Moving class</h3>
+          <p>Siswa mulai berpindah ke ruang mata pelajaran, tidak lagi menetap di satu kelas.</p>
+        </li>
+        <li class="tl-card" data-year="2001">
+          <span class="tl-card__year">2001</span>
+          <h3>Pindah ke Raya Wangun</h3>
+          <p>Secara bertahap sekolah pindah ke gedung baru di lahan sekitar 5.000 m², Kelurahan Sindangsari, Bogor Timur.</p>
+        </li>
+        <li class="tl-card" data-year="2002">
+          <span class="tl-card__year">2002</span>
+          <h3>Akreditasi melompat</h3>
+          <p>Status sekolah naik langsung dari terdaftar menjadi disamakan.</p>
+        </li>
+        <li class="tl-card" data-year="2003">
+          <span class="tl-card__year">2003</span>
+          <h3>Program TIK dibuka</h3>
+          <p>Program Teknik Informatika dan Komunikasi mulai menerima siswa.</p>
+        </li>
+        <li class="tl-card" data-year="2004">
+          <span class="tl-card__year">2004</span>
+          <h3>Sekolah model kecakapan hidup</h3>
+          <p>Wikrama ditunjuk sebagai sekolah model bidang kecakapan hidup. Bursa kerja khususnya dipercaya Kemenaker RI.</p>
+        </li>
+        <li class="tl-card" data-year="2005">
+          <span class="tl-card__year">2005</span>
+          <h3>Tempat uji kompetensi</h3>
+          <p>Menjadi tempat uji kompetensi LSP-APSI dan menjuarai Go Green School Competition.</p>
+        </li>
+        <li class="tl-card" data-year="2011">
+          <span class="tl-card__year">2011</span>
+          <h3>Multimedia dan sekolah saudara</h3>
+          <p>Program Multimedia dibuka. SMK Wikrama 1 Jepara dan SMK Wikrama 1 Garut berdiri.</p>
+        </li>
+        <li class="tl-card" data-year="2012">
+          <span class="tl-card__year">2012</span>
+          <h3>Adiwiyata Mandiri</h3>
+          <p>Penghargaan sekolah berbudaya lingkungan ini diserahkan langsung oleh Presiden Susilo Bambang Yudhoyono.</p>
+        </li>
+        <li class="tl-card" data-year="2013">
+          <span class="tl-card__year">2013</span>
+          <h3>Bermitra dengan GIZ</h3>
+          <p>Bekerja sama dengan GIZ dari Jerman, membuka SMK Wikrama 1 Bekasi, dan menjadi SMK berprestasi tingkat nasional.</p>
+        </li>
+        <li class="tl-card" data-year="2015">
+          <span class="tl-card__year">2015</span>
+          <h3>Bergabung dengan jaringan UNESCO</h3>
+          <p>Menjadi LSP untuk paket Multimedia dan anggota ASPnet, jaringan sekolah UNESCO.</p>
+        </li>
+        <li class="tl-card" data-year="2016">
+          <span class="tl-card__year">2016</span>
+          <h3>Juara hackathon Google</h3>
+          <p>Tim paket RPL meraih Juara I Hackathon Google Developer.</p>
+        </li>
+        <li class="tl-card" data-year="2021">
+          <span class="tl-card__year">2021</span>
+          <h3>SMK Pusat Keunggulan</h3>
+          <p>Terpilih sebagai pelaksana Program SMK Pusat Keunggulan dan bergabung dengan SEAMEO School's Network.</p>
+        </li>
+        <li class="tl-card" data-year="2022">
+          <span class="tl-card__year">2022</span>
+          <h3>Terbaik di keamanan siber</h3>
+          <p>Dinilai SMK PK terbaik dalam program keamanan siber Mastercard Academy.</p>
+        </li>
+      </ol>
+      <div class="timeline__rail" aria-hidden="true"><span class="timeline__progress"></span></div>
+    </section>
+
+    <!-- MOTTO -->
+    <section class="motto" aria-label="Motto">
+      <div class="motto__sticky">
+        <blockquote class="motto__text" data-words>Ilmu yang amaliah, amal yang ilmiah, akhlakul karimah.</blockquote>
+        <p class="motto__note">Motto yang dipegang Wikrama sejak 1996.</p>
+      </div>
+    </section>
+
+    <!-- JURUSAN -->
+    <section class="majors" id="jurusan">
+      <div class="majors__pin">
+        <div class="panel majors__panel">
+          <div class="majors__head">
+            <h2>Tujuh jurusan, satu gedung</h2>
+            <p>Gulir untuk berpindah jurusan, atau pilih langsung di bawah. Jendela gedung menyala dengan warna jurusan yang sedang dibuka.</p>
+          </div>
+
+          <div class="majors__stage">
+            <article class="major" style="--c:#2F5BD3" data-glow="#5B8CFF">
+              <p class="major__abbr" data-split>PPLG</p>
+              <h3 class="major__name">Pengembangan Perangkat Lunak dan Gim</h3>
+              <p class="major__desc">Membuat perangkat lunak dari ide sampai siap dipakai: aplikasi web, aplikasi mobile, dan gim. Tim dari jurusan ini, saat masih bernama RPL, menjuarai Hackathon Google Developer pada 2016.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Pemrograman web dan mobile</li><li>Basis data</li><li>Desain antarmuka (UI/UX)</li><li>Pengembangan gim</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Web developer</li><li>Mobile developer</li><li>Game developer</li><li>Software tester</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#0E7F76" data-glow="#2ED3C2">
+              <p class="major__abbr" data-split>TJKT</p>
+              <h3 class="major__name">Teknik Jaringan Komputer dan Telekomunikasi</h3>
+              <p class="major__desc">Merancang, memasang, dan merawat jaringan, dari kabel dan fiber optik sampai server dan keamanan siber. Pada 2022 Wikrama dinilai SMK PK terbaik di program keamanan siber Mastercard Academy.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Instalasi jaringan dan fiber optik</li><li>Administrasi server</li><li>Keamanan siber</li><li>Telekomunikasi nirkabel</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Teknisi jaringan</li><li>Network administrator</li><li>Analis keamanan siber</li><li>Teknisi telekomunikasi</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#B8336A" data-glow="#FF5C9D">
+              <p class="major__abbr" data-split>DKV</p>
+              <h3 class="major__name">Desain Komunikasi Visual</h3>
+              <p class="major__desc">Mengolah pesan menjadi gambar, video, dan identitas visual yang mudah dipahami. Bidang ini meneruskan program Multimedia yang dibuka Wikrama pada 2011.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Desain grafis dan tipografi</li><li>Fotografi dan videografi</li><li>Animasi</li><li>Branding</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Desainer grafis</li><li>Ilustrator</li><li>Editor video</li><li>Content creator</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#8A6100" data-glow="#FFC23D">
+              <p class="major__abbr" data-split>MPLB</p>
+              <h3 class="major__name">Manajemen Perkantoran dan Layanan Bisnis</h3>
+              <p class="major__desc">Mengelola pekerjaan kantor yang membuat organisasi berjalan rapi: surat-menyurat, arsip, agenda, dan pelayanan. Bidang ini berakar dari Sekretaris, jurusan pertama Wikrama pada 1996.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Korespondensi dan kearsipan</li><li>Aplikasi perkantoran</li><li>Layanan pelanggan</li><li>Pengelolaan agenda dan rapat</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Staf administrasi</li><li>Sekretaris</li><li>Resepsionis</li><li>Customer service</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#B4501A" data-glow="#FF8A3D">
+              <p class="major__abbr" data-split>PMN</p>
+              <h3 class="major__name">Pemasaran</h3>
+              <p class="major__desc">Memahami cara produk sampai ke tangan pembeli, di toko maupun lewat internet. Siswa belajar menjual, mempromosikan, dan mengelola toko daring.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Digital marketing</li><li>Penjualan dan negosiasi</li><li>Pengelolaan toko daring</li><li>Riset pasar</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Digital marketer</li><li>Sales executive</li><li>Admin e-commerce</li><li>Wirausaha</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#A8352A" data-glow="#FF5A45">
+              <p class="major__abbr" data-split>Kuliner</p>
+              <h3 class="major__name">Kuliner</h3>
+              <p class="major__desc">Mengolah bahan menjadi hidangan yang aman, lezat, dan layak jual, dari persiapan di dapur sampai penyajian di meja.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Masakan Indonesia dan kontinental</li><li>Pastry dan bakery</li><li>Higiene dan sanitasi</li><li>Manajemen dapur</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Cook</li><li>Pastry chef</li><li>Staf katering</li><li>Wirausaha kuliner</li></ul></div>
+              </div>
+            </article>
+
+            <article class="major" style="--c:#5B43B8" data-glow="#A68BFF">
+              <p class="major__abbr" data-split>Perhotelan</p>
+              <h3 class="major__name">Perhotelan</h3>
+              <p class="major__desc">Melayani tamu dengan standar industri hospitality, dari meja depan sampai kamar dan restoran.</p>
+              <div class="major__cols">
+                <div><h4>Yang dipelajari</h4><ul><li>Front office</li><li>Housekeeping</li><li>Layanan makanan dan minuman</li><li>Bahasa Inggris pelayanan</li></ul></div>
+                <div><h4>Arah karier</h4><ul><li>Front office agent</li><li>Room attendant</li><li>Waiter dan waitress</li><li>Guest relation officer</li></ul></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="majors__index" role="group" aria-label="Pilih jurusan">
+            <button type="button" style="--c:#2F5BD3">PPLG</button>
+            <button type="button" style="--c:#0E7F76">TJKT</button>
+            <button type="button" style="--c:#B8336A">DKV</button>
+            <button type="button" style="--c:#8A6100">MPLB</button>
+            <button type="button" style="--c:#B4501A">PMN</button>
+            <button type="button" style="--c:#A8352A">Kuliner</button>
+            <button type="button" style="--c:#5B43B8">Perhotelan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Masuk ke gedung -->
+    <section class="dive" aria-hidden="true">
+      <p class="dive__text">Selamat datang di Wikrama.</p>
+    </section>
+
+    <!-- KUNJUNGI -->
+    <section class="visit" id="kunjungi">
+      <h2>Datang langsung ke Raya Wangun.</h2>
+      <div class="visit__grid">
+        <div>
+          <h3>Alamat</h3>
+          <p>Jl. Raya Wangun, Kelurahan Sindangsari, Bogor Timur, Kota Bogor 16720</p>
+        </div>
+        <div>
+          <h3>Telepon</h3>
+          <p><a href="tel:02518242411">0251-8242411</a></p>
+        </div>
+        <div>
+          <h3>Yayasan</h3>
+          <p>Di bawah naungan Yayasan Prawitama sejak 1996.</p>
+        </div>
+      </div>
+      <div class="visit__actions">
+        <a class="btn" href="https://www.google.com/maps?q=-6.6453711,106.8438536" target="_blank" rel="noopener">Buka di Google Maps</a>
+        <a class="btn btn--ghost" href="https://smkwikrama.sch.id" target="_blank" rel="noopener">Kunjungi situs resmi</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Situs ini proyek mandiri, bukan situs resmi SMK Wikrama Bogor. Model 3D gedung adalah ilustrasi, bukan replika arsitektur aslinya. Data sejarah dari smkwikrama.sch.id.</p>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
