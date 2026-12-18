@@ -156,12 +156,8 @@ main { position: relative; z-index: 4; }
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   transition: color 0.4s ease;
 }
-.nav__brand {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
-  text-decoration: none; color: var(--wikrama);
-}
-.nav__mark { width: 30px; height: 30px; }
+.nav__brand { display: block; flex: none; border-radius: 50%; }
+.nav__logo { display: block; width: 64px; height: 64px; }
 .nav__links {
   display: flex; gap: 4px;
   padding: 5px; border-radius: var(--radius-pill);
@@ -175,7 +171,6 @@ main { position: relative; z-index: 4; }
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 .nav__links a:hover { background: var(--hujan); color: var(--kabut-2); }
-.nav.is-dark .nav__brand { color: var(--kabut-2); }
 .nav.is-dark .nav__links { background: rgba(243, 247, 245, 0.1); color: var(--kabut-2); box-shadow: none; }
 .nav.is-dark .nav__links a:hover { background: var(--kabut-2); color: var(--hujan); }
 
@@ -473,7 +468,7 @@ h2 {
 /* ---------- Responsif ---------- */
 @media (max-width: 760px) {
   .nav { top: 10px; }
-  .nav__brand span { display: none; }
+  .nav__logo { width: 46px; height: 46px; }
   .nav__links a { padding: 7px 10px; }
 
   .backdrop-title .split { transform: translateY(-24vh); }
@@ -497,6 +492,14 @@ h2 {
   .major__cols { gap: 12px; margin-top: 10px; }
   .major__cols li { padding-top: 1px; padding-bottom: 1px; }
   .majors__index button { padding: 5px 10px; }
+}
+
+/* HP: rapatkan menu supaya keempat tautan muat di samping logo */
+@media (max-width: 430px) {
+  .nav { gap: 8px; }
+  .nav__logo { width: 44px; height: 44px; }
+  .nav__links { gap: 0; padding: 4px; }
+  .nav__links a { padding: 7px 5px; font-size: 0.8rem; }
 }
 
 @media (max-width: 760px) and (max-height: 700px) {
